@@ -13,7 +13,7 @@
 <img src="figs/logo.png" width="65%"/>
 </div>
 
-### [<a href="https://huggingface.co/papers/2503.14487" target="_blank">arXiv</a>] [<a href="https://shiml20.github.io/DiffMoE/" target="_blank">Project Page</a>] [<a href="https://huggingface.co/datasets/KwaiVGI/DiffMoE/" target="_blank">Code</a>]
+### [<a href="https://arxiv.org/abs/2503.14487" target="_blank">arXiv</a>] [<a href="https://shiml20.github.io/DiffMoE/" target="_blank">Project Page</a>] [<a href="https://github.com/KlingAIResearch/DiffMoE" target="_blank">Code</a>]
 
 _**[Minglei Shi<sup>1*</sup>](https://github.com/shiml20/), [Ziyang Yuan<sup>1*</sup>](https://scholar.google.ru/citations?user=fWxWEzsAAAAJ&hl=en), [Haotian Yang<sup>2</sup>](https://scholar.google.com/citations?user=LH71RGkAAAAJ&hl=en), [Xintao Wang<sup>2†</sup>](https://xinntao.github.io/),  [Mingwu Zheng<sup>2</sup>](https://scholar.google.com.hk/citations?user=MdizB60AAAAJ&hl=en), [Xin Tao<sup>2</sup>](https://www.xtao.website/), [Wenliang Zhao<sup>1</sup>](https://wl-zhao.github.io/), [Wenzhao Zheng<sup>1</sup>](https://wzzheng.net/), [Jie Zhou<sup>1</sup>](https://www.imem.tsinghua.edu.cn/info/1330/2128.htm),[Jiwen Lu<sup>1†</sup>](https://www.au.tsinghua.edu.cn/info/1078/3156.htm), [Pengfei Wan<sup>2</sup>](https://scholar.google.com/citations?user=P6MraaYAAAAJ&hl=en), [Di Zhang<sup>2</sup>](https://openreview.net/profile?id=~Di_ZHANG3), [Kun Gai<sup>2</sup>](https://scholar.google.com/citations?user=PXO4ygEAAAAJ&hl=zh-CN)**_
 <br>
@@ -25,7 +25,7 @@ _**[Minglei Shi<sup>1*</sup>](https://github.com/shiml20/), [Ziyang Yuan<sup>1*<
 
 
 ## 🔥 Updates
-- __[2025.3.20]__: Release the [code](https://github.com/KwaiVGI/DiffMoE/) of DiffMoE
+- __[2025.3.20]__: Release the [code](https://github.com/KlingAIResearch/DiffMoE) of DiffMoE
 - __[2025.3.19]__: Release the [project page](https://shiml20.github.io/DiffMoE/) of DiffMoE
 
 <!-- This is a PyTorch/GPU implementation of the paper [DiffMoE](xxxx) -->
@@ -33,7 +33,7 @@ _**[Minglei Shi<sup>1*</sup>](https://github.com/shiml20/), [Ziyang Yuan<sup>1*<
 
 ## 📖 Introduction
 
-**TL;DR:** DiffMoE is a dynamic MoE Transformer that outperforms 3× larger dense models in diffusion tasks, using global token pool and adaptive routing while keeping 1× parameter activation.  <br>
+**TL;DR:** DiffMoE is a dynamic MoE Transformer that matches ~3× larger dense models in diffusion tasks, using a batch-level global token pool and adaptive routing while keeping 1× activated parameters.  <br>
 
 
 This repo contains:
@@ -76,7 +76,7 @@ Download [ImageNet](http://image-net.org/download) dataset, and place it in your
 
 Download the code:
 ```
-git clone https://github.com/KwaiVGI/DiffMoE.git 
+git clone https://github.com/KlingAIResearch/DiffMoE.git
 cd DiffMoE
 ```
 
@@ -84,7 +84,7 @@ cd DiffMoE
 A suitable [conda](https://conda.io/) environment named `diffmoe` can be created and activated with:
 
 ```
-conda env create -f environment.yaml
+conda env create -f environment.yml
 conda activate diffmoe
 ```
 
@@ -105,7 +105,7 @@ Pre-trained models are Coming soon, stay tuned !
 | Dense-DiT-XL-Flow   | 675M               | 700K        | 1.0 | 14.77   | 86.82           |
 | DiffMoE-L-E16-Flow   | 454M               | 700K        | 1.0 | 14.41   | 88.19           |
 | Dense-DiT-XL-Flow   | 675M                | 7000K       | 1.0 | 9.47 | 115.58         |
-| DiffMoE-L-E8-Flow   | 458M                | 7000K       | 1.0 | 9.60 | 131.45         |
+| DiffMoE-L-E8-Flow   | 458M                | 7000K       | 1.0 | 9.60 | 131.46         |
 | Dense-DiT-XL-DDPM   | 675M                | 7000K       | 1.0 | 9.62 | 123.19         |
 | DiffMoE-L-E8-DDPM   | 458M                | 7000K       | 1.0 | 9.17 | 131.10         |
 
