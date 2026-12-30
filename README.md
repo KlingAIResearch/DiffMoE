@@ -38,9 +38,9 @@ _**[Minglei Shi<sup>1*</sup>](https://github.com/shiml20/), [Ziyang Yuan<sup>1*<
 
 This repo contains:
 
-* 🪐 A simple PyTorch implementation of [Dense-DiT](models/models_DiT.pu), [EC-DiT](models/models_ECDiT.py), [TC-DiT](models/models_TCDiT.py), [DifffMoE](models/models_DiffMoE.py)
+* 🪐 A simple PyTorch implementation of [Dense-DiT](models/models_DiT.py), [EC-DiT](models/models_ECDiT.py), [TC-DiT](models/models_TCDiT.py), [DiffMoE](models/models_DiffMoE.py)
 <!-- * ⚡️ Pre-trained class-conditional DiffMoE models trained on ImageNet 256x256 and 512x512 -->
-* 🛸 An DiffMoE [training and evaluation script](train.py) using PyTorch DDP
+* 🛸 A DiffMoE [training and evaluation script](train.py) using PyTorch DDP
 <!-- * 🎉 Also checkout our [Hugging Face model cards](xxxxx). -->
 
 
@@ -56,7 +56,7 @@ This repo contains:
   <img src="figs/teaser.png" width="720">
 </p>
 
-Token Accessibility and Dynamic Computation. (a) Token accessibility levels from token isolation to crosssample interaction. Colors represent tokens in different samples, ti indicates noise levels. (b) Performance-accessibility analysis across architectures. (c) Computational dynamics during diffusion sampling, showing adaptive computation from noise to image. (d) Class-wise computation allocation from hard (technical diagrams) to easy (natural photos) tasks. Results from DiffMoE-L-E16-Flow (700K).
+Token Accessibility and Dynamic Computation. (a) Token accessibility levels from token isolation to cross-sample interaction. Colors represent tokens in different samples, ti indicates noise levels. (b) Performance-accessibility analysis across architectures. (c) Computational dynamics during diffusion sampling, showing adaptive computation from noise to image. (d) Class-wise computation allocation from hard (technical diagrams) to easy (natural photos) tasks. Results from DiffMoE-L-E16-Flow (700K).
 
 
 <p align="center">
@@ -104,9 +104,9 @@ Pre-trained models are Coming soon, stay tuned !
 | Dense-DiT-L-Flow     | 458M               | 700K        | 1.0 | 17.01   | 78.17           |
 | Dense-DiT-XL-Flow   | 675M               | 700K        | 1.0 | 14.77   | 86.82           |
 | DiffMoE-L-E16-Flow   | 454M               | 700K        | 1.0 | 14.41   | 88.19           |
-| Dense-DiT-XL-Flow   | 458M                | 7000K       | 1.0 | 9.47 | 115.58         |
+| Dense-DiT-XL-Flow   | 675M                | 7000K       | 1.0 | 9.47 | 115.58         |
 | DiffMoE-L-E8-Flow   | 458M                | 7000K       | 1.0 | 9.60 | 131.45         |
-| Dense-DiT-XL-DDPM   | 458M                | 7000K       | 1.0 | 9.62 | 123.19         |
+| Dense-DiT-XL-DDPM   | 675M                | 7000K       | 1.0 | 9.62 | 123.19         |
 | DiffMoE-L-E8-DDPM   | 458M                | 7000K       | 1.0 | 9.17 | 131.10         |
 
 
